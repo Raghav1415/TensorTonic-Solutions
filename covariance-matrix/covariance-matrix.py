@@ -8,5 +8,5 @@ def covariance_matrix(X: list) -> np.ndarray:
     mean = np.mean(X,axis=0)
     centered = X - mean
 
-    cov = (np.transpose(centered) @ centered)/(len(X)-1)
+    cov = (np.transpose(centered) @ centered)/(X.shape[0]-1)
     return cov
